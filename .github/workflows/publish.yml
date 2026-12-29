@@ -1,0 +1,25 @@
+# Publica server.json en el registro oficial de MCP. GitHub acredita a la organización (OIDC), sin claves guardadas.
+name: Publish to the MCP registry
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: v1.8.47
+      SHA256: 3c85748eb18d1cc31b12c306e50cecf5a5b61eb8e501e57732cea5f361648917
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSLo publisher.tar.gz "https://github.com/modelcontextprotocol/registry/releases/download/$VERSION/mcp-publisher_linux_amd64.tar.gz"
+          echo "$SHA256  publisher.tar.gz" | sha256sum -c -
+          tar xzf publisher.tar.gz mcp-publisher
+      - run: ./mcp-publisher validate
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish

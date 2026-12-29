@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "facturear": {
+      "type": "http",
+      "url": "https://www.facture.ar/api/mcp"
+    }
+  }
+}
