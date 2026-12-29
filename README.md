@@ -98,7 +98,8 @@ Más detalle en [facture.ar/seguridad](https://www.facture.ar/seguridad).
 ## Si preferís programar
 
 Hay un SDK para cada lenguaje, sobre la [API REST](https://www.facture.ar/openapi.json):
-[Node.js y TypeScript](https://github.com/facturear/facturear-node), [Python](https://github.com/facturear/facturear-python), [PHP](https://github.com/facturear/facturear-php), [.NET](https://github.com/facturear/facturear-dotnet), [Java](https://github.com/facturear/facturear-java), [Kotlin](https://github.com/facturear/facturear-kotlin), [Go](https://github.com/facturear/facturear-go), [Ruby](https://github.com/facturear/facturear-ruby), [Rust](https://github.com/facturear/facturear-rust) y [Swift](https://github.com/facturear/facturear-swift).
+[Node.js y TypeScript](https://github.com/facturear/facturear-node), [Python](https://github.com/facturear/facturear-python), [PHP](https://github.com/facturear/facturear-php), [.NET](https://github.com/facturear/facturear-dotnet), [Java](https://github.com/facturear/facturear-java), [Kotlin](https://github.com/facturear/facturear-kotlin), [Go](https://github.com/facturear/facturear-go), [Ruby](https://github.com/facturear/facturear-ruby), [Rust](https://github.com/facturear/facturear-rust), [Swift](https://github.com/facturear/facturear-swift), [Visual FoxPro](https://github.com/facturear/facturear-foxpro), [Visual Basic 6 y VBA](https://github.com/facturear/facturear-vb6), y [Delphi y Lazarus](https://github.com/facturear/facturear-delphi).
+Cómo instalar cada uno está en [la guía de SDK](https://docs.facture.ar/es/guides/sdks).
 
 ## In English
 
